@@ -1,18 +1,14 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Irfan RS, cybersecurity graduate in Kerala. Explore IoT risk ranking, Wi-Fi monitoring, five simulated SOC investigations and two internships."><meta property="og:title" content="Irfan RS | Cybersecurity portfolio"><meta property="og:description" content="Explore my security projects, alert investigations and résumé."><meta property="og:url" content="https://irfanrastam.github.io/"><meta property="og:type" content="website"><title>Irfan RS • Cybersecurity portfolio</title>
 <link rel="stylesheet" href="/portfolio.css?v=gold1"><script defer src="/portfolio.js?v=gold1"></script><style>
-header{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(300px,1fr);gap:40px;text-align:left;padding:clamp(34px,5vw,68px) 5% 0;align-items:center}
-header .actions{justify-content:flex-start;gap:17px}header h1{font-size:clamp(64px,7vw,98px)}header .highlights{grid-column:1/-1;width:100%;text-align:center;margin:0 auto}header p{margin:18px 0}
-#profile{isolation:isolate;position:relative;overflow:hidden;width:100%;max-width:365px;margin:auto;padding:26px;border-radius:26px;border:1px solid #bdfff988;background:linear-gradient(135deg,#234962e8,#101f3df5 65%,#26264bf5);color:#f3ffff;box-shadow:inset 0 2px 1px #ffffff52,inset 0 -2px 4px #6ed4ff33,0 28px 55px #02081755;transition:transform .18s ease-out;transform:perspective(850px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
-#profile:before{position:absolute;content:"";inset:0;z-index:-1;background:radial-gradient(circle at var(--x,25%) var(--y,20%),#65ffe32e,transparent 55%),linear-gradient(120deg,transparent 28%,#ffffff10 29%,transparent 51%),repeating-radial-gradient(ellipse at 117% -14%,transparent 0 9px,#8cecff18 10px,transparent 11px)}
-#profile .status{font:13px monospace;color:#ebce91;letter-spacing:.08em}
-#profile .mark{width:88px;height:88px;display:grid;place-items:center;background:linear-gradient(145deg,#bcffec,#72d9fb 55%,#b4a4ff);border-radius:26px;font:bold 42px system-ui;letter-spacing:-.08em;color:#0d2441;margin:30px 0 18px;box-shadow:inset 1px 2px 2px white,0 10px 30px #08111d66}
-#profile strong{font-size:28px;letter-spacing:-.04em}#profile p{color:#d4e7f8;font-size:15px;margin:4px 0 22px}#profile div:last-child{display:flex;gap:24px;border-top:1px solid #ffffff33;padding-top:16px;font-size:15px}
-#openBrief{border-color:var(--accent);font-weight:600;color:var(--accent);padding:10px 16px}#brief{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:24px;width:min(685px,94vw);max-height:88vh;padding:clamp(20px,4vw,38px);box-shadow:0 32px 100px #020714aa}#brief::backdrop{background:#020818b8;backdrop-filter:blur(8px)}#brief form{float:right}#brief h2{font-size:34px;margin-bottom:12px}#brief p{font-size:16px}#brief a:not(.cta){color:var(--accent)}
-@media(max-width:900px){header{display:flex;flex-direction:column;gap:30px;padding:32px 6% 0}#profile{max-width:100%;padding:20px}#profile .mark{float:left;width:62px;height:62px;margin:6px 16px 10px 0;border-radius:18px;font-size:28px}#profile .status{display:block;margin-bottom:12px}#profile div:last-child{clear:both}#profile strong{font-size:23px}header .actions{justify-content:flex-start}}
-@media(max-width:520px){header .actions>*{width:100%;text-align:center}#profile .mark{float:none;margin:14px 0}}
+header{display:block;text-align:center}
+header p{max-width:62ch;margin:18px auto}
+header .actions{justify-content:center}
+header .highlights{margin:36px auto 0}
+#openBrief{border-color:var(--accent);font-weight:600;color:var(--accent);padding:10px 16px}#brief{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:24px;width:min(685px,94vw);max-height:88vh;padding:clamp(20px,4vw,38px);box-shadow:0 32px 100px #090805aa}#brief::backdrop{background:#090805c9;backdrop-filter:blur(8px)}#brief form{float:right}#brief h2{font-size:34px;margin-bottom:12px}#brief p{font-size:16px}#brief a:not(.cta){color:var(--accent)}
+@media(max-width:520px){header .actions>*{width:100%;text-align:center}}
 </style><nav><a class="brand" href="/">Irfan RS<span>.</span></a><a href="/story/">My story</a><a href="/projects/">Projects</a><a href="/soc/">SOC lab</a><a href="/#award">Award</a><a href="/#path">Career</a><a href="/blog/">Blog</a><a href="/#contact">Contact</a><button id="theme" aria-label="Toggle light mode" aria-pressed="false">Light</button></nav><dialog id="intro" aria-label="Portfolio introduction"><canvas width="900" height="500" aria-hidden="true"></canvas><div class="words"><span>It started with curiosity.</span><strong>Irfan RS</strong><small>CYBERSECURITY · SECURITY OPERATIONS</small></div><form method="dialog"><button autofocus>Skip intro →</button></form></dialog>
-<header><div><small>KOLLAM, KERALA · INDIA</small><h1>Irfan RS</h1><h3>Cybersecurity · SOC L1 &amp; Junior Analyst</h3><p>A Linux terminal sparked my interest in cybersecurity. Two internships and a hackathon later, I’m focused on spotting threats and investigating alerts.</p><p><a href="/story/">Read my story →</a></p><div class="actions"><a class="cta" href="/projects/">View projects →</a><button id="openBrief" aria-haspopup="dialog" onclick="document.getElementById('brief').showModal()">Recruiter Mode</button><a download="Irfan_RS_Resume.pdf" href="Irfan_RS_Resume.pdf">Download résumé ↓</a></div></div>
-<aside id="profile" aria-label="Professional profile"><div class="status">● OPEN TO WORK</div><div class="mark" aria-hidden="true">IR</div><strong>Irfan RS</strong><p>B.Tech · Cyber Security, 2026<br>English &amp; Malayalam</p><div><a href="https://www.linkedin.com/in/irfanrastam/">LinkedIn ↗</a><a href="https://github.com/Irfanrastam">GitHub ↗</a></div></aside>
+<header><div><small>OPEN TO WORK · KOLLAM, INDIA</small><h1>Irfan RS</h1><h3>Cybersecurity · SOC L1 &amp; Junior Analyst</h3><p>A Linux terminal sparked my interest in cybersecurity. Two internships and a hackathon later, I’m focused on spotting threats and investigating alerts.</p><p><a href="/story/">Read my story →</a></p><div class="actions"><a class="cta" href="/projects/">View projects →</a><button id="openBrief" aria-haspopup="dialog" onclick="document.getElementById('brief').showModal()">Recruiter Mode</button><a download="Irfan_RS_Resume.pdf" href="Irfan_RS_Resume.pdf">Download résumé ↓</a></div></div>
+
 <div class="highlights"><a href="#path"><b>02</b> Internships</a><a href="/projects/"><b>03</b> Projects</a><a href="/soc/"><b>05</b> SOC cases</a></div></header>
 <dialog id="brief" aria-labelledby="briefTitle"><form method="dialog"><button autofocus>Close ×</button></form><small>RECRUITER MODE</small><h2 id="briefTitle">Irfan RS</h2>
 <p>Seeking SOC L1 and junior cybersecurity analyst roles. Based in Kollam, Kerala. B.Tech CSE (Cyber Security), 2026 · 7.75/10.</p>
@@ -22,15 +18,8 @@ header .actions{justify-content:flex-start;gap:17px}header h1{font-size:clamp(64
 <div class="actions"><a class="cta" href="Irfan_RS_Resume.pdf">Open résumé ↗</a><a href="https://www.linkedin.com/in/irfanrastam/">Contact on LinkedIn ↗</a></div></dialog>
 <script>
 (()=>{
-const brief=document.getElementById('brief'),card=document.getElementById('profile')
+const brief=document.getElementById('brief')
 brief.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=()=>brief.close())
-const reset=()=>card.removeAttribute('style')
-card.onpointerleave=reset
-card.onpointermove=e=>{
-if(e.pointerType!=='mouse'||matchMedia('(prefers-reduced-motion: reduce)').matches)return reset()
-const b=card.getBoundingClientRect(),x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height
-for(const [k,v] of Object.entries({rx:(.5-y)*9+'deg',ry:(x-.5)*11+'deg',x:x*100+'%',y:y*100+'%'}))card.style.setProperty('--'+k,v)
-}
 })()
 </script>
 <section id="work"><small>01 / SELECTED WORK</small><h2>What I’ve built</h2><div class="cards"><article><em>Risk prioritization</em><h3>IoT Vulnerability Scanner</h3><p>I combined device discovery with vulnerability records to help decide which findings deserve attention first.</p><a href="/projects/#project-1">Explore project →</a></article><article><em>Wireless monitoring</em><h3>Slipper Zero+</h3><p>I built an ESP32 monitor that flags unusual bursts of Wi-Fi disconnects.</p><a href="/projects/#project-2">Explore project →</a></article><article><em>Networking</em><h3>CNP Network Lab</h3><p>I created browser exercises for people learning how networks work.</p><a href="/projects/#project-3">Explore project →</a></article></div></section>
